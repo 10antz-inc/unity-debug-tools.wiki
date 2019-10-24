@@ -38,14 +38,13 @@ Slackでワークスペースとチャンネルが作成されていることを
  
  作成したBotのページのAPIトークンがアクセストークンとなる。
 
-
-![スクリーンショット 2019-10-23 14.39.26.png](https://github.com/10antz-inc/unity-debug-tools/blob/master/Docs/ScreenShot/LogSlackMessenger/4.png?raw=true)
- 
  次からはSlackでの操作
-
-![スクリーンショット 2019-10-23 14.28.13.png](https://github.com/10antz-inc/unity-debug-tools/blob/master/Docs/ScreenShot/LogSlackMessenger/5.png?raw=true)
+![スクリーンショット 2019-10-23 14.39.26.png](https://github.com/10antz-inc/unity-debug-tools/blob/master/Docs/ScreenShot/LogSlackMessenger/4.png?raw=true)
 
 Botを追加したいチャンネルの設定でアプリを追加するを選択する。
+![スクリーンショット 2019-10-23 14.28.13.png](https://github.com/10antz-inc/unity-debug-tools/blob/master/Docs/ScreenShot/LogSlackMessenger/5.png?raw=true)
+
+先ほど作成したBotを追加
 
 Unityに移動しAssets/LogSlackMessenger/Samples/Scenes/DebugLogSample.sceneを開く
 HierarchyでLogSlackMessengerを選択し、InspectorのAccessTokenに先ほどのAPIトークンを入力する
@@ -58,8 +57,8 @@ Webブラウザで[Slack](https://slack.com/intl/ja-jp/signin)にアクセスす
 
 指定のチャンネルを開く
 その時にURLを確認すると以下のようになっている
-https://app.slack.com/client/XXXXXXXXX/XXXXXXXXX
-「/」で区切られた最後の文字がチャンネルidになっている
+https://app.slack.com/client/XXXXXXXXX/YYYYYYYYY
+「/」で区切られた最後の文字列YYYYYYYYYがチャンネルidになっている
 
 Unityに移動し、
 Assets/LogSlackMessenger/Samples/Scenes/DebugLogSample.sceneを開く
@@ -87,9 +86,13 @@ UserNameは任意の名前を入力
 
 ## スクリーンショットを撮るときのプロジェクト独自の処理
 Assets/LogSlackMessenger/Scripts/LogSlackMessenger.csにて
+
 ScreenShotPreProcess() //スクリーンショットを撮る前に行う処理
+
 void ScreenShotPostProcess() //スクリーンショットを撮った後に行う処理
+
 が空の状態で定義されています。
+
 ここでそれぞれのプロジェクトごとに、デバッグメニューを非表示にする処理を入れてスクリーンショットにデバッグメニューが映らないようにすることが可能です。
 
 ## その他送信したい情報があるとき
