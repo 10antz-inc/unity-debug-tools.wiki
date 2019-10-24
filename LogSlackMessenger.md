@@ -37,9 +37,7 @@ Slackでワークスペースとチャンネルが作成されていることを
  ![スクリーンショット 2019-10-23 14.33.56.png](https://github.com/10antz-inc/unity-debug-tools/blob/master/Docs/ScreenShot/LogSlackMessenger/3.png?raw=true)
  
  作成したBotのページのAPIトークンがアクセストークンとなる。
- 
-Unityに移動しAssets/LogSlackMessenger/Samples/Scenes/DebugLogSample.sceneを開く
-HierarchyでLogSlackMessengerを選択し、InspectorのAccessTokenに先ほどのAPIトークンを入力する
+
 
 ![スクリーンショット 2019-10-23 14.39.26.png](https://github.com/10antz-inc/unity-debug-tools/blob/master/Docs/ScreenShot/LogSlackMessenger/4.png?raw=true)
  
@@ -49,6 +47,8 @@ HierarchyでLogSlackMessengerを選択し、InspectorのAccessTokenに先ほど�
 
 Botを追加したいチャンネルの設定でアプリを追加するを選択する。
 
+Unityに移動しAssets/LogSlackMessenger/Samples/Scenes/DebugLogSample.sceneを開く
+HierarchyでLogSlackMessengerを選択し、InspectorのAccessTokenに先ほどのAPIトークンを入力する
 ![スクリーンショット 2019-10-23 14.36.18.png](https://github.com/10antz-inc/unity-debug-tools/blob/master/Docs/ScreenShot/LogSlackMessenger/6.png?raw=true)
 先ほど作成したBotを追加する
 
