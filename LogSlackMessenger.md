@@ -13,30 +13,30 @@ Slackでワークスペースとチャンネルが作成されていることを
 ## Botユーザーを作成し、そのアクセストークンを取得する方法
  [Bot管理ページ](https://bigriverholdings.slack.com/apps/A0F7YS25R-bots)を開く
  
- ![スクリーンショット 2019-10-23 14.31.44.png](./Docs/ScreenShot/1.png)
+ ![スクリーンショット 2019-10-23 14.31.44.png](https://github.com/10antz-inc/unity-debug-tools/blob/master/Docs/ScreenShot/LogSlackMessenger/1.png?raw=true)
  
  Slackに追加ボタンを押し
  
- ![スクリーンショット 2019-10-23 14.32.41.png](./Docs/ScreenShot/2.png)
+ ![スクリーンショット 2019-10-23 14.32.41.png](https://github.com/10antz-inc/unity-debug-tools/blob/master/Docs/ScreenShot/LogSlackMessenger/2.png?raw=true)
  
  Botの名前を決め、ボットインテグレーションを追加する
  
- ![スクリーンショット 2019-10-23 14.33.56.png](./Docs/ScreenShot/3.png)
+ ![スクリーンショット 2019-10-23 14.33.56.png](https://github.com/10antz-inc/unity-debug-tools/blob/master/Docs/ScreenShot/LogSlackMessenger/3.png?raw=true)
  
  作成したBotのページのAPIトークンがアクセストークンとなる。
  
 Unityに移動しAssets/LogSlackMessenger/Samples/Scenes/DebugLogSample.sceneを開く
 HierarchyでLogSlackMessengerを選択し、InspectorのAccessTokenに先ほどのAPIトークンを入力する
 
-![スクリーンショット 2019-10-23 14.39.26.png](./Docs/ScreenShot/4.png)
+![スクリーンショット 2019-10-23 14.39.26.png](https://github.com/10antz-inc/unity-debug-tools/blob/master/Docs/ScreenShot/LogSlackMessenger/4.png?raw=true)
  
  次からはSlackでの操作
 
-![スクリーンショット 2019-10-23 14.28.13.png](./Docs/ScreenShot/5.png)
+![スクリーンショット 2019-10-23 14.28.13.png](https://github.com/10antz-inc/unity-debug-tools/blob/master/Docs/ScreenShot/LogSlackMessenger/5.png?raw=true)
 
 Botを追加したいチャンネルの設定でアプリを追加するを選択する。
 
-![スクリーンショット 2019-10-23 14.36.18.png](./Docs/ScreenShot/6.png)
+![スクリーンショット 2019-10-23 14.36.18.png](https://github.com/10antz-inc/unity-debug-tools/blob/master/Docs/ScreenShot/LogSlackMessenger/6.png?raw=true)
 先ほど作成したBotを追加する
 
 
@@ -53,22 +53,22 @@ Assets/LogSlackMessenger/Samples/Scenes/DebugLogSample.sceneを開く
 HierarchyでLogSlackMessengerを選択し、InspectorのChannelIdに入力する
 
 
-![スクリーンショット 2019-10-23 15.27.48.png](./Docs/ScreenShot/7.png)
+![スクリーンショット 2019-10-23 15.27.48.png](https://github.com/10antz-inc/unity-debug-tools/blob/master/Docs/ScreenShot/LogSlackMessenger/7.png?raw=true)
 
 ## WebHookURLを取得する
 
 [こちら](https://bigriverholdings.slack.com/apps/new/A0F7XDUAZ--incoming-webhook-)からIncoming Webhookインテグレーションを追加する
 
-![スクリーンショット 2019-10-23 15.30.37.png](./Docs/ScreenShot/8.png)
+![スクリーンショット 2019-10-23 15.30.37.png](https://github.com/10antz-inc/unity-debug-tools/blob/master/Docs/ScreenShot/LogSlackMessenger/8.png?raw=true)
 
 追加すると以下の画面に遷移し、WebHookURLが取得できる
-![スクリーンショット 2019-10-23 15.31.17.png](./Docs/ScreenShot/9.png)
+![スクリーンショット 2019-10-23 15.31.17.png](https://github.com/10antz-inc/unity-debug-tools/blob/master/Docs/ScreenShot/LogSlackMessenger/9.png?raw=true)
 
 Unityに移動し、
 Assets/LogSlackMessenger/Samples/Scenes/DebugLogSample.sceneを開く
 HierarchyでLogSlackMessengerを選択し、InspectorのWebHookURLに入力する
 
-![スクリーンショット 2019-10-23 15.35.22.png](./Docs/ScreenShot/10.png)
+![スクリーンショット 2019-10-23 15.35.22.png](https://github.com/10antz-inc/unity-debug-tools/blob/master/Docs/ScreenShot/LogSlackMessenger/10.png?raw=true)
 
 UserNameは任意の名前を入力
 
