@@ -1,6 +1,6 @@
 # LogSlackMessenger
 
-[LogMsgMovie.mov](https://github.com/10antz-inc/unity-debug-tools/blob/master/Docs/Movie/LogMsgMovie.gif?raw=true)
+![LogMsgMovie.gif](https://github.com/10antz-inc/unity-debug-tools/blob/master/Docs/Movie/LogMsgMovie.gif?raw=true)
 
 ## 初めに
 LogSlackMessengerを利用するためには以下の３つの情報が必要となる
