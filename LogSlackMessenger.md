@@ -2,6 +2,19 @@
 
 ![LogMsgMovie.gif](https://github.com/10antz-inc/unity-debug-tools/blob/master/Docs/Movie/LogMsgMovie.gif?raw=true)
 
+デバッグに必要な情報をSlackに送信することができます。
+
+送信できる情報としましては、
+- スクリーンショット
+- 端末・システム・ユーザー情報
+- デバッグログ
+
+エラーだけ確認したいときはエラーログの出力のみ
+
+全てのログを確認したい場合は全てのログをhtmlで出力します。
+
+スクリーンショットがあることで、どのタイミングでエラーが発生したかを知ることができます。
+
 ## 初めに
 LogSlackMessengerを利用するためには以下の３つの情報が必要となる
 - Botユーザーのアクセストークン
